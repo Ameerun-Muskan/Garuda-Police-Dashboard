@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>GARUDA Reports</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+
+<div class="sidebar">
+
+<h1>GARUDA</h1>
+
+<ul>
+
+<li>
+<a href="index.html">Dashboard</a>
+</li>
+
+<li>
+<a href="offender.html">Offender Database</a>
+</li>
+
+<li>
+<a href="reports.html">Reports</a>
+</li>
+
+<li>
+<a href="case-management.html">Case Management</a>
+</li>
+
+<li>
+<a href="contact us.html">Contact Us</a>
+</li>
+
+</ul>
+
+</div>
+
+<!-- MAIN CONTENT -->
+
+<div class="main">
+
+<h2>REGION-WISE REPORTS</h2>
+
+<!-- STATISTICS CARDS -->
+
+<div class="cards">
+
+<div class="card">
+<h3>215</h3>
+<p>Total Arrests</p>
+</div>
+
+<div class="card">
+<h3>86 KG</h3>
+<p>Total Ganja Seized</p>
+</div>
+
+<div class="card">
+<h3>642</h3>
+<p>Total Cases</p>
+</div>
+
+</div>
+
+<!-- BAR GRAPH -->
+
+<div class="chart-box">
+
+<h3>Region-wise Arrest Analysis</h3>
+
+<canvas id="reportChart"></canvas>
+
+</div>
+
+<br>
+
+<!-- CRIME SUMMARY -->
+
+<div class="table-box">
+
+<h3>Region-wise Crime Summary</h3>
+
+<table>
+
+<tr>
+<th>Region</th>
+<th>Cases</th>
+<th>Arrests</th>
+<th>Seizures</th>
+</tr>
+
+<tr>
+<td>Tirupati Urban</td>
+<td>120</td>
+<td>70</td>
+<td>30kg</td>
+</tr>
+
+<tr>
+<td>Chandragiri</td>
+<td>85</td>
+<td>45</td>
+<td>20kg</td>
+</tr>
+
+<tr>
+<td>Renigunta</td>
+<td>60</td>
+<td>35</td>
+<td>15kg</td>
+</tr>
+
+<tr>
+<td>Srikalahasti</td>
+<td>40</td>
+<td>25</td>
+<td>10kg</td>
+</tr>
+
+<tr>
+<td>Puttur</td>
+<td>20</td>
+<td>15</td>
+<td>5kg</td>
+</tr>
+
+</table>
+
+</div>
+
+<br>
+
+<!-- RECENT SEIZURES -->
+
+<div class="table-box">
+
+<h3>Recent Ganja Seizures</h3>
+
+<table>
+
+<tr>
+<th>Date</th>
+<th>Location</th>
+<th>Quantity</th>
+<th>Status</th>
+</tr>
+
+<tr>
+<td>12-05-2026</td>
+<td>Tirupati Urban</td>
+<td>12kg</td>
+<td>Seized</td>
+</tr>
+
+<tr>
+<td>10-05-2026</td>
+<td>Renigunta</td>
+<td>8kg</td>
+<td>Under Investigation</td>
+</tr>
+
+<tr>
+<td>08-05-2026</td>
+<td>Chandragiri</td>
+<td>5kg</td>
+<td>Case Filed</td>
+</tr>
+
+</table>
+
+</div>
+
+</div>
+
+<script>
+
+const ctx = document.getElementById('reportChart');
+
+new Chart(ctx, {
+    type: 'bar',
+
+    data: {
+        labels: [
+            'Tirupati Urban',
+            'Chandragiri',
+            'Renigunta',
+            'Srikalahasti',
+            'Puttur'
+        ],
+
+        datasets: [{
+            label: 'Number of Arrests',
+
+            data: [70, 45, 35, 25, 15],
+
+            backgroundColor: [
+                '#3498db',
+                '#2ecc71',
+                '#f39c12',
+                '#9b59b6',
+                '#e74c3c'
+            ],
+
+            borderWidth: 1,
+            borderRadius: 5
+        }]
+    },
+
+    options: {
+        responsive: true,
+
+        plugins: {
+            legend: {
+                display: true
+            },
+
+            title: {
+                display: true,
+                text: 'Region-wise Arrest Analysis'
+            }
+        },
+
+        scales: {
+            y: {
+                beginAtZero: true,
+                title: {
+                    display: true,
+                    text: 'Number of Arrests'
+                },
+                ticks: {
+                    stepSize: 10
+                }
+            },
+
+            x: {
+                title: {
+                    display: true,
+                    text: 'Regions'
+                }
+            }
+        }
+    }
+});
+
+</script>
+
+
+</body>
+
+</html>

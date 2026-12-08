@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GARUDA Dashboard</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+
+<h1>GARUDA</h1>
+
+<p>
+<a href="index.html">Dashboard</a>
+</p>
+
+<p>
+<a href="offender.html">Offender Database</a>
+</p>
+
+<p>
+<a href="reports.html">Reports</a>
+</p>
+
+<p>
+<a href="case-management.html">Case Management</a>
+</p>
+
+<p>
+<a href="contact us.html">Contact Us</a>
+</p>
+
+</div>
+
+    <!-- MAIN CONTENT -->
+    <div class="main">
+
+        <!-- TOPBAR -->
+        <div class="topbar">
+            <h2>TIRUPATI DISTRICT POLICE</h2>
+
+        </div>
+
+        <!-- DASHBOARD CARDS -->
+        <div class="cards">
+
+            <div class="card">
+                <h3>3248</h3>
+                <p>Total Offenders</p>
+            </div>
+
+            <div class="card">
+                <h3>642</h3>
+                <p>Active Cases</p>
+            </div>
+
+            <div class="card">
+                <h3>215</h3>
+                <p>Arrests</p>
+            </div>
+
+            <div class="card">
+                <h3>86.35 KG</h3>
+                <p>Seizures</p>
+            </div>
+
+        </div>
+
+        <!-- CHART + HOTSPOT SECTION -->
+        <div class="charts">
+
+            <!-- CHART -->
+            <div class="chart-box">
+                <h2>Monthly Ganja Seizures (KG)</h2>
+
+                <canvas id="monthlySeizureChart"></canvas>
+            </div>
+
+            <!-- HOTSPOTS -->
+            <div class="hotspot-box">
+
+                <h2>Top Hotspot Areas</h2>
+
+                <div class="hotspot-item">
+                    <span>Tirupati Urban</span>
+                    <span>120 Cases</span>
+                </div>
+
+                <div class="hotspot-item">
+                    <span>Renigunta</span>
+                    <span>80 Cases</span>
+                </div>
+
+                <div class="hotspot-item">
+                    <span>Chandragiri</span>
+                    <span>60 Cases</span>
+                </div>
+
+                <div class="hotspot-item">
+                    <span>Srikalahasti</span>
+                    <span>40 Cases</span>
+                </div>
+
+                <div class="hotspot-item">
+                    <span>Puttur</span>
+                    <span>20 Cases</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    
+    <!-- JAVASCRIPT -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,51 @@
+GARUDA DASHBOARD
+
+GARUDA is an AI-powered Anti Drug Monitoring System developed for Tirupati District Police.
+
+Dashboard Statistics
+
+Total Offenders : 3248
+
+Active Cases : 642
+
+Arrests : 215
+
+Total Ganja Seizures : 86.35 KG
+
+Monthly Ganja Seizures
+
+January - 12 KG
+
+February - 18 KG
+
+March - 22 KG
+
+April - 28 KG
+
+May - 35 KG
+
+June - 40 KG
+
+July - 46 KG
+
+August - 53 KG
+
+September - 60 KG
+
+October - 68 KG
+
+November - 75 KG
+
+December - 86.35 KG
+
+Top Hotspot Areas
+
+Tirupati Urban - 120 Cases
+
+Renigunta - 80 Cases
+
+Chandragiri - 60 Cases
+
+Srikalahasti - 40 Cases
+
+Puttur - 20 Cases

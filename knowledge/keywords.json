@@ -1,0 +1,80 @@
+{
+  "dashboard": [
+    "dashboard",
+    "statistics",
+    "offenders",
+    "cases",
+    "arrests",
+    "seizures",
+    "hotspot",
+    "monthly",
+    "ganja"
+  ],
+
+  "hierarchy": [
+    "sp",
+    "superintendent",
+    "dsp",
+    "ci",
+    "si",
+    "asi",
+    "constable",
+    "hierarchy",
+    "rank"
+  ],
+
+  "stations": [
+    "station",
+    "police station",
+    "tirupati east",
+    "tirupati west",
+    "renigunta",
+    "chandragiri",
+    "puttur",
+    "srikalahasti"
+  ],
+
+  "rehabilitation": [
+    "rehabilitation",
+    "rehab",
+    "de addiction",
+    "recovery",
+    "counselling"
+  ],
+
+  "ndps": [
+    "ndps",
+    "drug",
+    "ganja",
+    "narcotics",
+    "trafficking",
+    "psychotropic"
+  ],
+
+  "reports": [
+    "report",
+    "region",
+    "crime summary",
+    "district report"
+  ],
+
+  "contact": [
+    "contact",
+    "phone",
+    "email",
+    "address",
+    "location"
+  ],
+  "officers":[
+    "sp",
+    "superintendent",
+    "officer",
+    "ips",
+    "dsp",
+    "ci",
+    "si",
+    "asi",
+    "head constable",
+    "constable"
+]
+}

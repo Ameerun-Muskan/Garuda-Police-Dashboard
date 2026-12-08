@@ -1,0 +1,39 @@
+OFFENDER DATABASE
+
+Example Record
+
+Name : Ravi Kumar
+
+Alias : Pasha
+
+Region : Tirupati Urban
+
+Role : Supplier
+
+Status : Wanted
+
+Example Record
+
+Name : Suresh
+
+Alias : Bell
+
+Region : Chandragiri
+
+Role : Financier
+
+Status : Investigation
+
+Example Record
+
+Name : Karthik
+
+Alias : Kitty
+
+Region : Renigunta
+
+Role : Peddler
+
+Status : Custody
+
+This database is for demonstration purposes only.

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Offender</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="main">
+
+<h2>Add New Offender</h2>
+
+<form id="offenderForm">
+
+    <input type="text" id="name" placeholder="Name" required>
+    <br><br>
+
+    <input type="text" id="alias" placeholder="Alias" required>
+    <br><br>
+
+    <input type="text" id="region" placeholder="Region" required>
+    <label>Region</label>
+
+<select id="region" required>
+
+<option value="">Select Region</option>
+
+<option>Tirupati Urban</option>
+<option>Tirupati Rural</option>
+<option>Renigunta</option>
+<option>Chandragiri</option>
+<option>Srikalahasti</option>
+<option>Puttur</option>
+<option>Pakala</option>
+
+</select>
+    <br><br>
+<label>Role</label>
+
+<select id="role" required>
+
+<option value="">Select Role</option>
+
+<option>Supplier</option>
+
+<option>Peddler</option>
+
+<option>Financier</option>
+
+<option>Transporter</option>
+
+<option>Cultivator</option>
+
+<option>Consumer</option>
+
+</select>
+    <br><br>
+
+    <input type="text" id="status" placeholder="Status" required>
+    <br><br>
+
+    <button type="submit">Save Offender</button>
+
+</form>
+
+</div>
+
+<script>
+
+document.getElementById("offenderForm")
+.addEventListener("submit", function(e){
+
+    e.preventDefault();
+
+    const offender = {
+
+        name: document.getElementById("name").value,
+        alias: document.getElementById("alias").value,
+        region: document.getElementById("region").value,
+        role: document.getElementById("role").value,
+        status: document.getElementById("status").value
+
+    };
+
+    let offenders =
+    JSON.parse(localStorage.getItem("offenders")) || [];
+
+    offenders.push(offender);
+
+    localStorage.setItem(
+        "offenders",
+        JSON.stringify(offenders)
+    );
+
+    alert("Offender Added Successfully");
+
+    window.location.href="offender.html";
+
+});
+
+</script>
+
+</body>
+</html>
